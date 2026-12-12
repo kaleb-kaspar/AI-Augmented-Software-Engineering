@@ -35,6 +35,9 @@ The GitHub Actions workflow runs these same commands on pushes and pull requests
 - `POST /habits/{id}/checkin` `{ "day": "2026-09-22" }`
 - `GET /habits/{id}/checkins`
 
+Habit names are stripped and must not be empty. Check-in days must use a valid
+`YYYY-MM-DD` date.
+
 ## Files
 - `main.py` — the app
 - `test_main.py` — pytest suite
